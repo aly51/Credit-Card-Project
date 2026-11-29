@@ -29,4 +29,6 @@ Readme only explains the structure of project for explanation of project please 
 └── README.md
 └── Video.md                        
 ```
-In code Section each file's name highlights the function of code in it, while in metrics section each folder's name tells which model's metrics are stored in it the metrics are stored in four files a classification report in classification_report.txt, confusion matrix for the model in confusion_matrix.csv, the detailed metrics in metrics.json, the predictions of model, actual label, and probability assigned by the model are located in predictions.csv
+In code Section each file's name highlights the function of code in it, while in metrics section each folder's name tells which model's metrics are stored in it the metrics are stored in four files a classification report in classification_report.txt, confusion matrix for the model in confusion_matrix.csv, the detailed metrics in metrics.json, the predictions of model, actual label, and probability assigned by the model are located in predictions.csv.
+
+Video.md contains the link of video walkthrough of the report and the code.
